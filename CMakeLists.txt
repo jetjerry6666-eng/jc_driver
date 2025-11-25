@@ -1,0 +1,20 @@
+cmake_minimum_required(VERSION 3.5)
+project(JC_Driver LANGUAGES C CXX VERSION 1.0.0)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+set(ROOT_SOURCE_DIR ${PROJECT_SOURCE_DIR})
+
+if(DEFINED SELECTED_TARGET)
+    set(TARGET_PATH "${PROJECT_SOURCE_DIR}/tests/${SELECTED_TARGET}")
+    if(EXISTS "${TARGET_PATH}/CMakeLists.txt")
+        message(STATUS "Building test target: ${SELECTED_TARGET}")
+        add_subdirectory("${TARGET_PATH}" "tests/${SELECTED_TARGET}")
+    else()
+        message(FATAL_ERROR "Test target '${SELECTED_TARGET}' not found.")
+    endif()
+else()
+    message(FATAL_ERROR "SELECTED_TARGET is not defined. Use -DSELECTED_TARGET=xxx")
+endif()

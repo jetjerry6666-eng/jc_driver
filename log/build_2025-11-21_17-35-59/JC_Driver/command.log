@@ -1,0 +1,2 @@
+Invoking command in '/home/nvidia/LJW/jc_driver-master/build/JC_Driver': /usr/bin/cmake /home/nvidia/LJW/jc_driver-master -DCMAKE_INSTALL_PREFIX=/home/nvidia/LJW/jc_driver-master/install/JC_Driver
+Invoked command in '/home/nvidia/LJW/jc_driver-master/build/JC_Driver' returned '1': /usr/bin/cmake /home/nvidia/LJW/jc_driver-master -DCMAKE_INSTALL_PREFIX=/home/nvidia/LJW/jc_driver-master/install/JC_Driver

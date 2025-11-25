@@ -1,0 +1,2 @@
+add_subdirectory(ethercat)
+add_subdirectory(sharemem)

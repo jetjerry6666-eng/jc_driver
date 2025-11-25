@@ -1,0 +1,4 @@
+[31mCMake Error at CMakeLists.txt:19 (message):
+  SELECTED_TARGET is not defined.  Use -DSELECTED_TARGET=xxx
+
+[0m

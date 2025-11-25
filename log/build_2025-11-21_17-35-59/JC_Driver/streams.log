@@ -1,0 +1,20 @@
+[0.020s] Invoking command in '/home/nvidia/LJW/jc_driver-master/build/JC_Driver': /usr/bin/cmake /home/nvidia/LJW/jc_driver-master -DCMAKE_INSTALL_PREFIX=/home/nvidia/LJW/jc_driver-master/install/JC_Driver
+[0.131s] -- The C compiler identification is GNU 11.4.0
+[0.248s] -- The CXX compiler identification is GNU 11.4.0
+[0.268s] -- Detecting C compiler ABI info
+[0.416s] -- Detecting C compiler ABI info - done
+[0.442s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.443s] -- Detecting C compile features
+[0.444s] -- Detecting C compile features - done
+[0.455s] -- Detecting CXX compiler ABI info
+[0.624s] -- Detecting CXX compiler ABI info - done
+[0.648s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.648s] -- Detecting CXX compile features
+[0.649s] -- Detecting CXX compile features - done
+[0.651s] [31mCMake Error at CMakeLists.txt:19 (message):
+[0.651s]   SELECTED_TARGET is not defined.  Use -DSELECTED_TARGET=xxx
+[0.652s] 
+[0.652s] [0m
+[0.652s] -- Configuring incomplete, errors occurred!
+[0.652s] See also "/home/nvidia/LJW/jc_driver-master/build/JC_Driver/CMakeFiles/CMakeOutput.log".
+[0.661s] Invoked command in '/home/nvidia/LJW/jc_driver-master/build/JC_Driver' returned '1': /usr/bin/cmake /home/nvidia/LJW/jc_driver-master -DCMAKE_INSTALL_PREFIX=/home/nvidia/LJW/jc_driver-master/install/JC_Driver
